@@ -1,0 +1,158 @@
+
+header{
+    background-color: #003785;
+    color: whitesmoke;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    padding-left: 1%;
+    text-align: left;
+}
+
+
+nav{
+    text-align: center;
+}
+
+nav a{
+    color: whitesmoke;
+    text-decoration: none;
+    margin-inline: 15px;
+}
+
+nav a:hover{
+    color: blueviolet;
+}
+
+
+body{
+    background-color:whitesmoke;
+    font-family: 'roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#personal{
+    background-color: #1465bb;
+    color: whitesmoke;
+    text-align: center;
+    padding-bottom: 15px;
+    border-radius: 66px;
+}
+
+#personal h1{
+    font-size: 250%;
+}
+
+#personal h3{
+    font-weight: bolder;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.persona img{
+    border-radius: 200px 100px;
+}
+
+.persona p{
+    padding-bottom: 10px;
+}
+
+
+#nuestra-historia{
+    background-color: #1465bb;
+    color: whitesmoke;
+    text-align: center;
+    padding-bottom: 20px;
+    border-radius: 66px;
+}
+
+#nuestra-historia h1{
+    font-size: 200%;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+#nuestra-historia img{
+    border-radius: 200px;
+    width: 250px;
+    height: 250px;
+}
+
+
+#testimonios{
+    background-color: #2196f3;
+    color: whitesmoke;
+    text-align: center;
+    border-radius: 66px;
+}
+
+#testimonios h1{
+    font-size: 200%;
+}
+
+#testimonios h3{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#testimonios .testimonio img{
+    border-radius: 100px;
+}
+
+#convenios{
+    background-color: #416864;
+    text-align: center;
+    color: whitesmoke;
+    padding-bottom: 15px;
+
+}
+
+#convenios h1{
+    font-size: 150%;
+}
+
+#convenios img{
+    border-radius: 20px;
+    width: 250px;
+    margin-inline: 5px;
+    height: 250px;
+}
+
+#oficinas{
+    background-color: #81c9fa;
+    text-align: center;
+    color: whitesmoke;
+    padding-bottom: 15px;
+    border-radius: 66px;
+}
+
+#oficinas h1{
+    font-size: 150%;
+}
+
+#oficinas img{
+    border-radius: 50px;
+}
+
+#formulario-contacto{
+    background-color: #416864;
+    text-align: center;
+    color: burlywood;
+    padding-bottom: 2%;
+}
+
+#formulario-contacto p{
+    text-emphasis-style: open triangle;
+    text-emphasis-position: under right;
+}
+
+
+footer{
+    background-color: #003785;
+    color: #416864;
+    text-align: center;
+    padding: 10px;
+}
+
+.redes-sociales img{
+    width: 30px;
+    margin: 10px;
+}
